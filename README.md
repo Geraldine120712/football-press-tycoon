@@ -1,73 +1,106 @@
-# 足球新闻大亨 · Football Press Tycoon
+# Football Press Tycoon
 
-[English](README.en.md) · 简体中文
+English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-一家租着办公室的体育小报。一只坐在电话簿上的猫主编。还有一份明天照样得出的报纸。
+**A small browser game about running a football newspaper. The editor is a cat.**
 
-这是正在制作中的浏览器小游戏：经营《周一体育》，找消息、打电话、追独家，决定什么上头条，再看看读者、同行和俱乐部会怎么回应。
+A rented newsroom, a stack of phone books to reach the desk, and another issue to get out tonight. Welcome to **Monday Sports**.
 
-可以认真做新闻，也可以写评论、炒旧闻，或者在没什么可写的时候替俱乐部登一则招聘启事。某次随口一问可能挖到大消息；辛苦跑来的采访，也可能只够填一个小栏。希望最后每个人办出来的报纸都有一点自己的样子。
+Follow leads, call sources, chase a scoop, choose your front page—and see what readers, rival papers and football clubs make of it. Do careful reporting, write an opinion piece, keep a transfer rumour alive, or fill a quiet day with a job advert the club never asked you to write.
 
-> **周一体育：我们比事实早一步。**
+> Monday Sports: One step ahead of the facts.
 
-## 现在做到哪里了？
+**Current build: v0.16.5 · three playable days · Simplified Chinese · offline**
 
-最新可玩版是 **v0.16.5：三日原型**，目前只有简体中文。
+## What you do
 
-- 采访、选择报道方向、安排一个头条和两个小栏，傍晚付印。
-- 报道会带来读者来信、同行引用，以及一些新的联系人和麻烦。
-- 旧材料可以留到以后；新闻少的时候，也得想办法把报纸出完。
-- 有粗像素办公室、会动的猫、环境音和 BGM，以及每天实际印出来的一张报纸。
+Each morning brings a handful of leads. You have a limited number of interview arrangements, and some reporters will not get back until the afternoon. Decide which story deserves another call, which material to save, and what goes into one lead slot and two smaller columns.
 
-下一步是把这一小段扩成**完整的第一周**，尽量回收之前已经审过的新闻，补好后续与经营上的取舍。七天排期目前还是纸面草案，并没有装进这个版本。
+In the evening, print the paper. Your choices can bring readers, rival coverage, new contacts or complaints—and give you something to follow tomorrow. The finished issues stay in your archive.
 
-**英语和日语化可能会在完整第一周做出来之后进行。** 现在先把中文版本做得好玩一点，再考虑让更多人读到《周一体育》。
+The fun is meant to come from finding an unexpected story and shaping a paper with its own personality. A cautious report is not automatically the best choice; an outrageous guess can turn out to be right. Sometimes a lovely interview barely sells. Sometimes an old rumour pays the bills.
 
-## 怎么玩
+Cash, readers, reputation, wages, rent, printing costs, ads and occasional freelance help give those editorial decisions a practical side. The economy is still being tuned.
 
-下载这个仓库并解压，用浏览器打开：
+## A look around
+
+![The editing desk in v0.16.5](screenshots/newsroom-v0165.png)
+
+**The editing desk.** Incoming leads and rival clippings sit beside interview assignments and editorial choices. The right-hand page shows the issue taking shape; the office and filing drawers sit on the left. The interface is currently in Chinese.
+
+![Reporting materials grouped by source and time in v0.16.5](screenshots/reporting-v0165.png)
+
+**Following a story over time.** New material can open new ways to cover a story—or lead somewhere else entirely. Editorial choices are grouped by when and how the information arrived, so earlier material stays usable without becoming one long list.
+
+![A printed newspaper from v0.16.3](screenshots/newspaper-v0163.png)
+
+**The paper you actually made.** This earlier v0.16.3 screenshot shows a quiet-day issue leading with a mock head-coach vacancy. The newspaper feature is retained in v0.16.5; this is a historical gameplay capture, not a newly translated interface.
+
+## Play the prototype
+
+Download this repository (**Code → Download ZIP**), unzip it, and open:
 
 **[outputs/足球新闻大亨-v0.16.5-编辑桌.html](outputs/足球新闻大亨-v0.16.5-编辑桌.html)**
 
-它是一个离线单文件游戏，不用安装依赖，也不用启动服务器。图片、字体和声音所需代码都在里面。浏览器通常要等第一次点击后才允许播放声音。
+Use a desktop browser. No installation, local server or online account is needed to play. Images, fonts and the audio-generating code are bundled in the HTML file. Sound may wait for your first click because of browser autoplay rules.
 
-在 GitHub 上点击 HTML 链接看到的是文件页面；请下载后在本地打开。试玩时若想重来，可以使用游戏里的重开入口。
+Clicking the HTML link on GitHub opens the file page, not the game itself—download it and open it locally. There is an in-game restart option for another go.
 
-## 想看看制作过程？
+## Where development is heading
 
-- [目前进度与待办](docs/当前状态-2026-11-14.md)
-- [七天排期草案](docs/reviews/七天排期草案-2026-11-14.md)
-- [GAME_DESIGN.md](GAME_DESIGN.md)：想做怎样的游戏，以及明确不想做什么。
-- [MECHANICS.md](MECHANICS.md)：各版本实际实现了什么。
-- [DECISIONS.md](DECISIONS.md) / [CHANGELOG.md](CHANGELOG.md)：设计决定与更新记录。
-- [HANDOFF.md](HANDOFF.md)：更详细的协作入口，以及还没实装的纸面样稿。
+The current prototype covers **three days**, including a quiet news day where saved interviews, commentary and recycled stories become useful. The next milestone is a **complete first week**, mostly reusing previously reviewed stories while improving their follow-ups and the choices involved in keeping the paper running.
 
-文档保留了不少历史记录。旧版本里出现过的东西，不一定已经迁进最新原型；看进度时以“当前状态”和对应版本说明为准。
+**English and Japanese versions may follow once the full first week is playable.** For now, the game and working design documents remain in Chinese; this page and the Japanese overview are introductions, not a localized game build.
 
-## 源码与素材
+The seven-day schedule, longer character stories, achievements and keepsake photos in the docs are plans or concept material. They are not all in the playable build.
 
-当前源码在 `work/v16.5/`。项目用 HTML、CSS 和 JavaScript 制作，还没有大型框架或服务端。
+## How it is being made
 
-从仓库根目录重新生成试玩文件：
+This is a small project led by a human creator (Cat), developed with AI assistants. The creator leads game direction, editorial tone, playtesting and acceptance of changes. AI assistants contribute implementation, story drafts, debugging, tests and documentation; writing and mechanics are revised through playtests and close review.
+
+One major iteration moved away from a rigid sequence of fact-checking questions toward a working newsroom: choosing what to pursue, discovering unexpected leads, changing the front page and seeing specific consequences. The current three-day build is a way to test whether those decisions are fun before expanding the content.
+
+The target is a compact daily management sim with dry humor. Most people in this world speak normally. The absurdity comes from what happens, what gets printed, and what the editor does to fill tomorrow's paper.
+
+## Technical notes
+
+- **HTML, CSS and vanilla JavaScript**, without a large framework or backend.
+- Authored stories and source responses in `content.js` and `scarcity.js`; state transitions and publication outcomes in `model.js`.
+- Browser interface and newspaper rendering in `app.js`; material grouping and colleague notes in separate presentation modules.
+- Local browser saves, archived editions, a pixel-art office and synthesized audio.
+- A small Python build script bundles the game into a single offline HTML file. Node.js checks cover story conditions, state transitions and UI-related behavior; they do not replace browser playtests.
+
+Current source: **`work/v16.5/`**. From the repository root:
 
 ```sh
 python3 work/v16.5/build.py
-```
-
-已有自动检查需要 Node.js，不需要安装 npm 包：
-
-```sh
 node --check work/v16.5/combined.js
 node work/v16.5/test.cjs
 node work/v16.5/test-ui.cjs
 ```
 
-构建会复用 `work/v15/` 中的办公室、音频与资料，以及 `work/desk-preview/assets/` 的插画；测试还需要包内的少量历史版本对照文件。请保留目录结构。`work/v15/combined.js` 目前也是实际构建依赖。
+Python's standard library and Node's built-in modules are sufficient; no npm install is needed. The build reuses approved office visuals, audio and reference data from `work/v15/`, plus illustrations from `work/desk-preview/assets/`. Tests also use a few included historical files for comparison. Keep the directory structure intact: `work/v15/combined.js` is currently a required input, even though the current combined file is generated.
 
-字体来源及随附许可见 [字体说明](work/v16.5/assets/FONTS.md)。纪念照片等概念图保存在文档中，不代表已经成为游戏功能。
+Font sources and supplied licenses are listed in the [font notes](work/v16.5/assets/FONTS.md).
 
-## 欢迎来聊
+## Design notebook
 
-这是猫和 AI 助手一起慢慢做的小项目，正在一边试玩一边改。足球知识不是入职要求，毕竟主编是一只猫。
+The working documents remain in Chinese:
 
-如果愿意试试，最想知道的是：**哪里让你想继续追？哪篇报纸让你笑了？什么时候开始觉得重复，或者不知道该点哪里？** 报错时附上版本、天数和此前做过的操作就很有帮助。
+| Document | What it covers |
+|---|---|
+| [Current status](docs/当前状态-2026-11-14.md) | Implemented features, known issues and pending work |
+| [Seven-day outline](docs/reviews/七天排期草案-2026-11-14.md) | A proposed schedule, story reuse and spending choices—not yet implemented |
+| [GAME_DESIGN.md](GAME_DESIGN.md) | The intended experience and design boundaries |
+| [MECHANICS.md](MECHANICS.md) | Actual mechanisms and conditions across versions |
+| [DECISIONS.md](DECISIONS.md) | Important decisions and their reasons |
+| [CHANGELOG.md](CHANGELOG.md) | Version history |
+| [HANDOFF.md](HANDOFF.md) | A detailed project guide and unimplemented story drafts |
+
+Historical notes describe their own versions. Older features and stories are not necessarily present in the latest prototype.
+
+## Feedback welcome
+
+You do not have to be a football expert. If you try it, the most useful things to hear are: **What made you want to follow a lead? Which article made you laugh? When did things feel repetitive—or leave you unsure what to click?**
+
+For bugs, please include the version, day and steps leading up to the problem. Thanks for stopping by the newsroom.
