@@ -1,0 +1,14 @@
+{
+  "note": "Uses hidden verdicts to check reachability only; not a model of player difficulty.",
+  "runs": 42,
+  "sevenDays": 42,
+  "wins": 21,
+  "readers": [
+    827,
+    952
+  ],
+  "cash": [
+    353,
+    465
+  ]
+}

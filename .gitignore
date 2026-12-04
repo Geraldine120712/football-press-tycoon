@@ -1,0 +1,17 @@
+# Local files and caches
+.DS_Store
+.Rhistory
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+
+# Rebuilt current bundle; v15/combined.js remains a required input.
+/work/v16.5/combined.js
+
+# Sharing archives and local hosting configuration
+*.zip
+.openai/
